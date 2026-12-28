@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
+  <rect width="1200" height="320" rx="12" fill="#F6F3EC"/>
+  <!-- Architectural Swiss grid lines -->
+  <line x1="60" y1="0" x2="60" y2="320" stroke="#DFD8CA" stroke-width="1"/>
+  <line x1="820" y1="0" x2="820" y2="320" stroke="#DFD8CA" stroke-width="1"/>
+  <line x1="1140" y1="0" x2="1140" y2="320" stroke="#DFD8CA" stroke-width="1"/>
+  <line x1="0" y1="54" x2="1200" y2="54" stroke="#DFD8CA" stroke-width="1"/>
+  <line x1="0" y1="266" x2="1200" y2="266" stroke="#DFD8CA" stroke-width="1"/>
+
+  <!-- Top Index Bar -->
+  <text x="84" y="34" fill="#756F66" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">NO. 01 · PORTFOLIO &amp; PROFILE SYSTEM</text>
+  <circle cx="852" cy="30" r="4.5" fill="#047857"/>
+  <text x="866" y="34" fill="#047857" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4">OPEN TO INTERNSHIPS</text>
+
+  <!-- Main Editorial Headline -->
+  <text x="84" y="136" fill="#141413" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="400" letter-spacing="-1">Seelam Moniesh</text>
+  <text x="84" y="196" fill="#B45309" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-style="italic" font-weight="400" letter-spacing="-1">Srinivas</text>
+  <text x="84" y="238" fill="#4A4640" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400">AI &amp; Agentic AI Engineer  ·  LLM Apps, Prompt Engineering &amp; Python</text>
+
+  <!-- Right Metric Column (Swiss Grid) -->
+  <text x="848" y="102" fill="#756F66" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.8">VERIFIED CREDENTIALS</text>
+  <text x="848" y="136" fill="#141413" font-family="Georgia, serif" font-size="34">23</text>
+  <text x="900" y="136" fill="#4A4640" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">certs · 210+ hrs</text>
+
+  <line x1="848" y1="158" x2="1116" y2="158" stroke="#DFD8CA" stroke-width="1"/>
+
+  <text x="848" y="186" fill="#756F66" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.8">PRIMARY FOCUS</text>
+  <text x="848" y="216" fill="#141413" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="600">Agentic AI · Gemini · RAG</text>
+  <text x="848" y="238" fill="#4A4640" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13">B.Tech CSE–IoT · PSCMR</text>
+
+  <!-- Bottom Meta Bar -->
+  <text x="84" y="298" fill="#756F66" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.4">VIJAYAWADA, IN</text>
+  <text x="300" y="298" fill="#756F66" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.4">GITHUB.COM/MONIESH95</text>
+  <text x="848" y="298" fill="#B45309" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.4">SYNCED VIA PROFILE.JSON</text>
+
+  <!-- Corner accent marks -->
+  <rect x="0" y="0" width="6" height="320" fill="#B45309"/>
+  <rect x="6" y="0" width="3" height="320" fill="#047857"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="11.5" stroke="#D8D1C5"/>
+</svg>
