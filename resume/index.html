@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume Studio — Seelam Moniesh Srinivas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="mode-editorial">
+  <!-- Non-printing Studio Toolbar -->
+  <header class="studio-toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="toolbar-left">
+        <a href="../portfolio/index.html" class="back-link">← Portfolio</a>
+        <span class="toolbar-sep">|</span>
+        <span class="toolbar-title">Resume Studio</span>
+        <span class="sync-pill">Synced to profile.json</span>
+      </div>
+
+      <div class="toolbar-controls">
+        <div class="seg-control" role="group" aria-label="Resume layout">
+          <button type="button" class="seg-btn active" data-layout="editorial">Editorial</button>
+          <button type="button" class="seg-btn" data-layout="ats">ATS Classic</button>
+        </div>
+
+        <div class="seg-control" role="group" aria-label="Certifications scope">
+          <button type="button" class="seg-btn active" data-certs="featured">Top 8 (1-Page)</button>
+          <button type="button" class="seg-btn" data-certs="all">All 23</button>
+        </div>
+
+        <label class="toggle-check">
+          <input type="checkbox" id="togglePhone" checked />
+          <span>Phone</span>
+        </label>
+
+        <button type="button" id="printBtn" class="print-btn">Export / Print PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- A4 Printable Sheet -->
+  <main class="sheet-stage">
+    <article class="resume-sheet" id="resumeSheet" aria-label="Resume document"></article>
+  </main>
+
+  <script src="../data/profile.bundle.js"></script>
+  <script src="../data/resume.private.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
