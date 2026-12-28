@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="236" viewBox="0 0 420 236" fill="none">
+  <rect width="420" height="236" rx="10" fill="#141311"/>
+  <rect x="0.5" y="0.5" width="419" height="235" rx="9.5" stroke="#2E2C27"/>
+  <!-- Architectural grid -->
+  <line x1="28" y1="0" x2="28" y2="236" stroke="#26241F" stroke-width="1"/>
+  <line x1="0" y1="42" x2="420" y2="42" stroke="#26241F" stroke-width="1"/>
+  <!-- Top bar -->
+  <text x="42" y="26" fill="#968E81" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.6">03 · AUTOMATION</text>
+  <rect x="332" y="13" width="66" height="19" rx="3" fill="#422E0D"/>
+  <text x="345" y="26" fill="#F59E0B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8">SYNCED</text>
+  <!-- Title -->
+  <text x="42" y="80" fill="#F3EFE6" font-family="Georgia, 'Times New Roman', serif" font-size="25">Dynamic Profile</text>
+  <text x="42" y="106" fill="#F59E0B" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-style="italic">Ecosystem</text>
+  <!-- Architecture diagram: 1 JSON -> 4 outputs -->
+  <rect x="242" y="64" width="64" height="26" rx="4" fill="#F59E0B"/>
+  <text x="251" y="81" fill="#141311" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700">profile.json</text>
+  <path d="M306 77 L324 77 M324 64 L324 166" stroke="#5A554A" stroke-width="1.2"/>
+  <line x1="324" y1="68" x2="338" y2="68" stroke="#10B981" stroke-width="1.2"/>
+  <line x1="324" y1="98" x2="338" y2="98" stroke="#F59E0B" stroke-width="1.2"/>
+  <line x1="324" y1="128" x2="338" y2="128" stroke="#C7C0B3" stroke-width="1.2"/>
+  <line x1="324" y1="158" x2="338" y2="158" stroke="#10B981" stroke-width="1.2"/>
+
+  <rect x="338" y="58" width="62" height="20" rx="3" fill="#24221E" stroke="#10B981"/>
+  <text x="348" y="71" fill="#F3EFE6" font-family="ui-monospace, monospace" font-size="8">Portfolio</text>
+  <rect x="338" y="88" width="62" height="20" rx="3" fill="#24221E" stroke="#F59E0B"/>
+  <text x="351" y="101" fill="#F3EFE6" font-family="ui-monospace, monospace" font-size="8">Resume</text>
+  <rect x="338" y="118" width="62" height="20" rx="3" fill="#24221E" stroke="#5A554A"/>
+  <text x="352" y="131" fill="#F3EFE6" font-family="ui-monospace, monospace" font-size="8">GitHub</text>
+  <rect x="338" y="148" width="62" height="20" rx="3" fill="#24221E" stroke="#10B981"/>
+  <text x="349" y="161" fill="#F3EFE6" font-family="ui-monospace, monospace" font-size="8">LinkedIn</text>
+
+  <!-- Left bullets -->
+  <text x="42" y="136" fill="#C7C0B3" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11.5">Single JSON source of truth</text>
+  <text x="42" y="154" fill="#C7C0B3" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11.5">Editorial + ATS Resume PDF</text>
+  <text x="42" y="172" fill="#C7C0B3" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="11.5">23 certs · auto-synced via CI</text>
+  <!-- Bottom stack bar -->
+  <line x1="0" y1="196" x2="420" y2="196" stroke="#26241F" stroke-width="1"/>
+  <text x="42" y="219" fill="#968E81" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="0.6">JSON · PYTHON · GITHUB ACTIONS</text>
+  <rect x="0" y="0" width="5" height="236" fill="#F59E0B"/>
+</svg>
