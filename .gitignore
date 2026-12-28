@@ -1,0 +1,9 @@
+# Private resume-only contact data (phone number, etc.)
+data/resume.private.json
+data/resume.private.js
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
