@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seelam Moniesh Srinivas — AI &amp; Agentic AI Engineer</title>
+  <meta name="description" content="Editorial minimal portfolio of Seelam Moniesh Srinivas — AI & Agentic AI Engineer building LLM applications, prompt-engineered tools, and offline-first AI assistants." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="grid-backdrop" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <span class="monogram" id="navMonogram">MS</span>
+        <span class="brand-name" id="navName">Moniesh Srinivas</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">Profile</a>
+        <a href="#work">Work</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="../resume/index.html" class="nav-resume">Resume Studio <span aria-hidden="true">↗</span></a>
+      </nav>
+      <div class="topbar-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle Light / Warm Dark">
+          <span class="theme-dot"></span>
+          <span id="themeLabel">Paper</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Masthead -->
+    <section class="hero container">
+      <div class="hero-meta-bar">
+        <span class="mono-label">NO. 01 · PORTFOLIO SYSTEM</span>
+        <div class="status-pill" id="availabilityPill">
+          <span class="status-dot"></span>
+          <span id="availabilityText">Open to Internships</span>
+        </div>
+        <span class="mono-label hide-sm" id="heroLocation">Vijayawada, AP · India</span>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" id="heroRole">AI &amp; Agentic AI Engineer</p>
+          <h1 class="display-title" id="heroTitle">
+            Seelam Moniesh <span class="italic-accent">Srinivas</span>
+          </h1>
+          <p class="hero-tagline" id="heroTagline"></p>
+
+          <div class="hero-cta-row">
+            <a href="../resume/index.html" class="btn btn-primary">
+              Open Resume Studio <span aria-hidden="true">→</span>
+            </a>
+            <a href="#credentials" class="btn btn-secondary">
+              View 23 Credentials
+            </a>
+            <button id="copyEmailBtn" class="btn btn-ghost" type="button">
+              Copy Email
+            </button>
+          </div>
+
+          <div class="hero-social-strip" id="heroSocialStrip"></div>
+        </div>
+
+        <aside class="hero-aside">
+          <div class="portrait-frame">
+            <div class="corner tl"></div>
+            <div class="corner tr"></div>
+            <div class="corner bl"></div>
+            <div class="corner br"></div>
+            <img id="heroAvatar" alt="Portrait of Seelam Moniesh Srinivas" />
+            <div class="portrait-fallback" id="avatarFallback">MS</div>
+            <div class="portrait-caption">
+              <span class="mono-label">FIG. 01</span>
+              <span class="mono-label" id="syncStamp">SYNCED</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Swiss Metrics Strip -->
+      <div class="metrics-grid" id="metricsGrid"></div>
+    </section>
+
+    <!-- 01 / Profile -->
+    <section id="about" class="section container">
+      <div class="section-header">
+        <span class="section-index">01</span>
+        <div>
+          <p class="mono-label">PROFILE &amp; THESIS</p>
+          <h2 class="section-title">Practical AI, <span class="italic-accent">shipped cleanly.</span></h2>
+        </div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-prose">
+          <p class="lead-text" id="aboutSummary"></p>
+          <p class="body-muted" id="aboutShortBio"></p>
+          <div class="sync-note">
+            <span class="sync-indicator"></span>
+            <span>Single-source-of-truth powered by <code>data/profile.json</code> — dynamically linked with Resume Studio, GitHub README, and LinkedIn Kit.</span>
+          </div>
+        </div>
+
+        <div class="focus-panel">
+          <p class="mono-label panel-label">CURRENTLY EXPLORING</p>
+          <ul class="focus-list" id="focusList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Selected Work -->
+    <section id="work" class="section container">
+      <div class="section-header split">
+        <div class="section-header-left">
+          <span class="section-index">02</span>
+          <div>
+            <p class="mono-label">SELECTED WORK</p>
+            <h2 class="section-title">Projects &amp; <span class="italic-accent">experiments.</span></h2>
+          </div>
+        </div>
+        <div class="live-github-badge" id="githubSyncStatus">
+          <span class="mono-label">GITHUB · @MONIESH95</span>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid"></div>
+
+      <details class="lab-accordion">
+        <summary>
+          <span class="mono-label">ARCHIVE · PYTHON FOUNDATIONS LAB</span>
+          <span class="lab-summary-right">6 workshop scripts <span>+</span></span>
+        </summary>
+        <div class="lab-grid" id="practiceGrid"></div>
+      </details>
+    </section>
+
+    <!-- 03 / Credentials Vault -->
+    <section id="credentials" class="section container">
+      <div class="section-header split">
+        <div class="section-header-left">
+          <span class="section-index">03</span>
+          <div>
+            <p class="mono-label">VERIFIED CREDENTIALS VAULT</p>
+            <h2 class="section-title"><span id="certTotalCount">23</span> Certifications &amp; <span class="italic-accent">training.</span></h2>
+          </div>
+        </div>
+        <a id="driveVaultLink" class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer">
+          Open Drive Folder ↗
+        </a>
+      </div>
+
+      <div class="cert-controls">
+        <div class="filter-pills" id="certFilters" role="tablist" aria-label="Filter certificates by category"></div>
+        <div class="search-wrap">
+          <input id="certSearch" type="search" placeholder="Search title, issuer, or ID..." aria-label="Search certifications" />
+        </div>
+      </div>
+
+      <div class="cert-meta-line">
+        <span class="mono-label" id="certShowingCount">Showing 23 of 23 credentials</span>
+        <span class="mono-label">Click any ID to copy</span>
+      </div>
+
+      <div class="cert-table-wrap">
+        <table class="cert-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Credential</th>
+              <th>Issuer</th>
+              <th>Category</th>
+              <th>Issued</th>
+              <th>Verification</th>
+            </tr>
+          </thead>
+          <tbody id="certTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 04 / Capabilities -->
+    <section id="capabilities" class="section container">
+      <div class="section-header">
+        <span class="section-index">04</span>
+        <div>
+          <p class="mono-label">CAPABILITIES MATRIX</p>
+          <h2 class="section-title">Stack &amp; <span class="italic-accent">foundations.</span></h2>
+        </div>
+      </div>
+
+      <div class="skills-grid" id="skillsGrid"></div>
+    </section>
+
+    <!-- 05 / Education & Languages -->
+    <section id="education" class="section container">
+      <div class="section-header">
+        <span class="section-index">05</span>
+        <div>
+          <p class="mono-label">EDUCATION &amp; BACKGROUND</p>
+          <h2 class="section-title">Academic <span class="italic-accent">timeline.</span></h2>
+        </div>
+      </div>
+
+      <div class="edu-layout">
+        <div class="edu-timeline" id="eduTimeline"></div>
+        <aside class="languages-card">
+          <p class="mono-label panel-label">LANGUAGES</p>
+          <ul class="lang-list" id="langList"></ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Editorial Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="mono-label">GET IN TOUCH</p>
+          <h2 class="footer-headline">Let's build something <span class="italic-accent">useful.</span></h2>
+          <p class="footer-sub">Available for AI / GenAI internships, hackathon collaborations, and open-source work.</p>
+        </div>
+        <div class="footer-actions">
+          <a id="footerEmailLink" class="btn btn-primary btn-lg">Email Moniesh →</a>
+          <a href="../resume/index.html" class="btn btn-secondary btn-lg">Download Resume</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span class="mono-label" id="footerCopy">© 2026 Seelam Moniesh Srinivas</span>
+        <div class="footer-links" id="footerLinks"></div>
+        <span class="mono-label">Editorial Minimal · Single-Source JSON</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close project details">×</button>
+      <p class="mono-label" id="modalMeta"></p>
+      <h3 class="modal-title" id="modalTitle"></h3>
+      <p class="modal-subtitle" id="modalSubtitle"></p>
+      <p class="modal-summary" id="modalSummary"></p>
+      <div class="modal-section">
+        <p class="mono-label">KEY HIGHLIGHTS</p>
+        <ul id="modalHighlights"></ul>
+      </div>
+      <div class="modal-section">
+        <p class="mono-label">TECH STACK</p>
+        <div class="tag-row" id="modalStack"></div>
+      </div>
+      <div class="modal-actions" id="modalActions"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Local bundle fallback for zero-CORS file:// usage -->
+  <script src="../data/profile.bundle.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
