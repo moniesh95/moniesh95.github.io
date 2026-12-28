@@ -1,0 +1,39 @@
+name: Sync Dynamic Profile
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/profile.json"
+      - "scripts/sync_profile.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate Profile Bundle, GitHub README & LinkedIn Kit
+        run: python scripts/sync_profile.py
+
+      - name: Commit regenerated outputs if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/profile.bundle.js github/README.md linkedin/LINKEDIN_KIT.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: sync portfolio, github readme & linkedin kit from profile.json"
+            git push
+          else
+            echo "Everything is already in sync."
+          fi
