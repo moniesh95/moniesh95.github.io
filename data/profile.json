@@ -1,0 +1,504 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2026-12-28",
+  "identity": {
+    "fullName": "Seelam Moniesh Srinivas",
+    "displayName": "Moniesh Srinivas",
+    "monogram": "MS",
+    "role": "AI & Agentic AI Engineer",
+    "tagline": "Building LLM applications, intelligent agents, and data-driven software from Vijayawada, India.",
+    "shortBio": "B.Tech CSE (IoT) student at PSCMR College of Engineering & Technology specializing in Generative AI, Agentic AI workflows, Prompt Engineering, and Python-based software systems.",
+    "editorialSummary": "I design and build practical AI systems that turn conversational intelligence and large language models into reliable everyday tools. My flagship project, Joyful Echo v1.0, is a 100% offline cross-platform Flutter chatbot engineered for zero cloud dependency—complemented by a Gemini-powered article summarizer and 23 verified certifications across Agentic AI, Data Science, Python, Web Dev, IoT, and Quantum Computing.",
+    "availability": {
+      "status": "open",
+      "label": "Open to AI / GenAI Internships & Collaborations"
+    },
+    "location": {
+      "city": "Vijayawada",
+      "state": "Andhra Pradesh",
+      "country": "India",
+      "display": "Vijayawada, AP · India"
+    },
+    "email": "monieshsrinivas.seelam@gmail.com",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/244957649?v=4",
+    "links": {
+      "github": "https://github.com/moniesh95",
+      "githubUsername": "moniesh95",
+      "linkedin": "https://www.linkedin.com/in/moniesh-srinivas",
+      "portfolio": "https://moniesh95.github.io/portfolio/",
+      "resume": "https://moniesh95.github.io/resume/",
+      "certificatesFolder": "https://drive.google.com/drive/folders/10mBv-OxaAMMzLSc3X0hojB9qsRtVQFAi"
+    }
+  },
+  "headlineMetrics": [
+    { "label": "Verified Certifications", "value": "23", "detail": "Infosys · Udemy · NPTEL · Adobe" },
+    { "label": "Structured Learning", "value": "210+", "detail": "Hours across AI, ML, Data & Dev" },
+    { "label": "Shipped Live Apps", "value": "2", "detail": "Streamlit Cloud · Vercel" },
+    { "label": "Public Repositories", "value": "13", "detail": "Python · Dart/Flutter · HTML" }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Technology — CSE (Internet of Things)",
+      "shortDegree": "B.Tech, CSE–IoT",
+      "institution": "PSCMR College of Engineering & Technology",
+      "location": "Vijayawada, Andhra Pradesh",
+      "period": "Expected 2029",
+      "focus": "Artificial Intelligence, Machine Learning, Generative AI, Prompt Engineering, IoT Platforms & Software Engineering"
+    },
+    {
+      "degree": "High School Diploma",
+      "shortDegree": "High School Diploma",
+      "institution": "Atkinson High School",
+      "location": "Vijayawada, Andhra Pradesh",
+      "period": "Graduated 2022",
+      "focus": "Mathematics, Science & Foundations of Computing"
+    }
+  ],
+  "featuredProjects": [
+    {
+      "id": "joyful-echo-v1",
+      "index": "01",
+      "title": "Joyful Echo v1.0",
+      "subtitle": "Flagship · 100% Offline Cross-Platform Flutter AI Chatbot",
+      "category": "Flagship AI App",
+      "status": "Live",
+      "year": "2026",
+      "featured": true,
+      "summary": "My flagship project: a privacy-first, cross-platform Flutter chatbot engineered to reply reliably with zero internet dependency, zero cloud latency, and zero API keys—shipped for both Android and web.",
+      "highlights": [
+        "Engineered a modular offline reply engine (14 intent handlers including empathetic mood responses, jokes, live device clock, and reflective fallbacks) that always answers with no network or API cost.",
+        "Built clean Flutter architecture with Provider (ChangeNotifier + unmodifiable message stream), UUID v4 message modeling, natural typing-delay simulation (500–1200ms), and clear-chat confirmation UX.",
+        "Designed adaptive Material 3 light & dark themes with Google Fonts (Inter), smooth flutter_animate message transitions, animated typing indicator, and auto-scrolling chat viewport.",
+        "Deployed cross-platform to Android and live web on Vercel (1★ on GitHub)."
+      ],
+      "stack": ["Flutter", "Dart", "Provider", "Material 3", "Google Fonts", "flutter_animate", "UUID", "Vercel"],
+      "repoUrl": "https://github.com/moniesh95/joyful-echo-v1",
+      "liveUrl": "https://joyful-echo-v1.vercel.app",
+      "metrics": "Flagship · Live on Vercel · 1★"
+    },
+    {
+      "id": "text-summarizer",
+      "index": "02",
+      "title": "AI Text Summarizer",
+      "subtitle": "LLM-Powered Article & URL Condensation App",
+      "category": "Generative AI",
+      "status": "Live",
+      "year": "2026",
+      "featured": true,
+      "summary": "A production Streamlit web app powered by Google's Gemini LLM that turns long-form articles or raw URLs into accurate, controllable summaries.",
+      "highlights": [
+        "Supports dual input modes: direct pasted text and automatic article extraction from URLs via newspaper3k.",
+        "Prompt-engineered length presets (short: 2–3, medium: 4–6, long: 8–10 sentences) preserving key facts, names, and numbers.",
+        "Deployed on Streamlit Community Cloud with environment-based secret management using python-dotenv."
+      ],
+      "stack": ["Python", "Google Gemini API", "Streamlit", "Prompt Engineering", "newspaper3k", "python-dotenv"],
+      "repoUrl": "https://github.com/moniesh95/text-summarizer",
+      "liveUrl": "https://njhxuzw6fzarq5rzzupcam.streamlit.app",
+      "metrics": "Live on Streamlit Cloud"
+    },
+    {
+      "id": "dynamic-profile-system",
+      "index": "03",
+      "title": "Dynamic Profile Ecosystem",
+      "subtitle": "Single-Source-of-Truth Portfolio, Resume, GitHub & LinkedIn",
+      "category": "Automation",
+      "status": "New",
+      "year": "2026",
+      "featured": true,
+      "summary": "An editorial minimal identity engine where updating one structured JSON file automatically regenerates a live portfolio, print-ready ATS/Editorial resume, GitHub Profile README, and LinkedIn kit.",
+      "highlights": [
+        "Built a Python sync pipeline and GitHub Actions workflow to eliminate drift across developer profiles.",
+        "Dual-mode Resume Studio supporting Editorial Minimal (2-column Swiss) and ATS-Classic (1-column) print-to-PDF layouts.",
+        "Privacy-by-design architecture separating public profile data from resume-only private contact fields."
+      ],
+      "stack": ["JSON Schema", "HTML5", "CSS3", "JavaScript", "Python", "GitHub Actions"],
+      "repoUrl": "https://github.com/moniesh95/moniesh95",
+      "liveUrl": "",
+      "metrics": "4 Channels Synced"
+    },
+    {
+      "id": "metal-craft",
+      "index": "04",
+      "title": "Metalcraft E-Commerce",
+      "subtitle": "Full-Stack Custom Metal Furniture Platform",
+      "category": "Full-Stack Web",
+      "status": "In Progress",
+      "year": "2026",
+      "featured": false,
+      "summary": "Planned full-stack web platform enabling customers to browse metal furniture categories, inspect product specs, customize designs, and manage shopping carts.",
+      "highlights": [
+        "Scoped catalog browsing, design customization flow, and persistent cart management.",
+        "Repository initialized and prepared for full-stack implementation push."
+      ],
+      "stack": ["HTML5", "CSS3", "JavaScript", "Full-Stack Web"],
+      "repoUrl": "https://github.com/moniesh95/metal-craft",
+      "liveUrl": "",
+      "metrics": "In Development"
+    },
+    {
+      "id": "sih-2026",
+      "index": "05",
+      "title": "SIH 2026 Initiative",
+      "subtitle": "Smart India Hackathon 2026 Workspace",
+      "category": "Hackathon",
+      "status": "In Progress",
+      "year": "2026",
+      "featured": false,
+      "summary": "Dedicated collaboration repository for Smart India Hackathon 2026 prototyping and solution engineering.",
+      "highlights": [
+        "Reserved for team problem statement documentation, architecture, and prototype submission."
+      ],
+      "stack": ["Python", "AI/ML", "IoT", "Prototyping"],
+      "repoUrl": "https://github.com/moniesh95/SIH-2026",
+      "liveUrl": "",
+      "metrics": "Hackathon Prep"
+    }
+  ],
+  "practiceRepos": [
+    { "name": "Build_an_RPG_Character", "description": "Character creation & validation logic in Python", "language": "Python", "url": "https://github.com/moniesh95/Build_an_RPG_Character" },
+    { "name": "Build_a_Caesar_Cipher", "description": "Classical shift-cipher encryption & decryption script", "language": "Python", "url": "https://github.com/moniesh95/Build_a_Caesar_Cipher" },
+    { "name": "Apply_discount_function", "description": "Reusable pricing & discount calculation function", "language": "Python", "url": "https://github.com/moniesh95/Apply_discount_function" },
+    { "name": "Build_an_employee_profile", "description": "Structured employee profile modeling workshop", "language": "Python", "url": "https://github.com/moniesh95/Build_an_employee_profile" },
+    { "name": "Bill_Splitter", "description": "CLI group expense & bill splitting utility", "language": "Python", "url": "https://github.com/moniesh95/Bill_Splitter" },
+    { "name": "Movie-ticket-booking", "description": "Ticket pricing & seat booking logic workshop", "language": "Python", "url": "https://github.com/moniesh95/Movie-ticket-booking" }
+  ],
+  "skillGroups": [
+    {
+      "code": "01",
+      "category": "AI, Agentic AI & LLMs",
+      "description": "Core specialization",
+      "items": ["Generative AI", "Agentic AI Workflows", "AI Agents", "Prompt Engineering", "Google Gemini API", "LLM App Design", "No-Code AI Automation", "AI-Assisted Software Testing"]
+    },
+    {
+      "code": "02",
+      "category": "Languages & Development",
+      "description": "Software engineering foundations",
+      "items": ["Python", "SQL", "Java", "C", "Dart", "Flutter", "JavaScript", "HTML5", "CSS3", "Streamlit"]
+    },
+    {
+      "code": "03",
+      "category": "Data Science & Analytics",
+      "description": "Insights & modeling",
+      "items": ["Pandas", "Scikit-learn", "Tableau", "Excel Copilot", "Data Analysis", "Statistical Foundations"]
+    },
+    {
+      "code": "04",
+      "category": "Tools & Emerging Tech",
+      "description": "Workflow & domain depth",
+      "items": ["Git & GitHub", "GitHub Copilot", "GitHub Actions", "Vercel", "Streamlit Cloud", "IoT Platforms", "Quantum Computing (Qiskit)"]
+    }
+  ],
+  "certifications": [
+    {
+      "id": "infosys-agentic-ai",
+      "title": "AI Agents and Agentic AI for All",
+      "issuer": "Infosys Springboard",
+      "instructor": "Infosys Limited",
+      "date": "2026-09-30",
+      "displayDate": "Sep 2026",
+      "hours": null,
+      "category": "AI & Agents",
+      "credentialId": "Verify via QR / OnWingspan",
+      "verifyUrl": "https://verify.onwingspan.com",
+      "featured": true
+    },
+    {
+      "id": "infosys-genai",
+      "title": "Generative - AI for All",
+      "issuer": "Infosys Springboard",
+      "instructor": "Infosys Limited",
+      "date": "2026-09-30",
+      "displayDate": "Sep 2026",
+      "hours": null,
+      "category": "AI & Agents",
+      "credentialId": "Verify via QR / OnWingspan",
+      "verifyUrl": "https://verify.onwingspan.com",
+      "featured": true
+    },
+    {
+      "id": "infosys-prompt-eng",
+      "title": "Prompt Engineering",
+      "issuer": "Infosys Springboard",
+      "instructor": "Infosys Limited",
+      "date": "2026-09-30",
+      "displayDate": "Sep 2026",
+      "hours": null,
+      "category": "AI & Agents",
+      "credentialId": "Verify via QR / OnWingspan",
+      "verifyUrl": "https://verify.onwingspan.com",
+      "featured": false
+    },
+    {
+      "id": "udemy-agentic-simple",
+      "title": "Agentic AI Made Simple",
+      "issuer": "Udemy",
+      "instructor": "Ashish Prajapati",
+      "date": "2026-09-30",
+      "displayDate": "Sep 2026",
+      "hours": 4.5,
+      "category": "AI & Agents",
+      "credentialId": "UC-b5793e43-5977-4671-8736-e8db1f4aff91",
+      "verifyUrl": "https://ude.my/UC-b5793e43-5977-4671-8736-e8db1f4aff91",
+      "featured": true
+    },
+    {
+      "id": "udemy-frontend",
+      "title": "Frontend Web Developer: Modern HTML, CSS, JavaScript",
+      "issuer": "Udemy",
+      "instructor": "Laurence Svekis",
+      "date": "2026-09-12",
+      "displayDate": "Sep 2026",
+      "hours": 12,
+      "category": "Programming & Web",
+      "credentialId": "UC-ef0e6da8-3fcb-4dd3-a60d-537323864c36",
+      "verifyUrl": "https://ude.my/UC-ef0e6da8-3fcb-4dd3-a60d-537323864c36",
+      "featured": false
+    },
+    {
+      "id": "udemy-github-copilot",
+      "title": "GitHub Copilot Beginner to Pro - AI for Coding & Development",
+      "issuer": "Udemy",
+      "instructor": "Tom Phillips",
+      "date": "2026-09-12",
+      "displayDate": "Sep 2026",
+      "hours": 8,
+      "category": "Programming & Web",
+      "credentialId": "UC-37bff2a5-2aba-47f2-af9d-aed96e54890a",
+      "verifyUrl": "https://ude.my/UC-37bff2a5-2aba-47f2-af9d-aed96e54890a",
+      "featured": false
+    },
+    {
+      "id": "udemy-ai-agents-all",
+      "title": "AI Agents For All! Build No-Code AI Agents & Master AI 2026",
+      "issuer": "Udemy",
+      "instructor": "Diogo Alves de Resende",
+      "date": "2026-08-18",
+      "displayDate": "Aug 2026",
+      "hours": 7.5,
+      "category": "AI & Agents",
+      "credentialId": "UC-b8695af1-00d9-4207-97ed-d84a70f22502",
+      "verifyUrl": "https://ude.my/UC-b8695af1-00d9-4207-97ed-d84a70f22502",
+      "featured": false
+    },
+    {
+      "id": "udemy-genai-automation",
+      "title": "2026-Using Gen AI & AI Agent in Software Automation Testing",
+      "issuer": "Udemy",
+      "instructor": "Karthik KK",
+      "date": "2026-08-18",
+      "displayDate": "Aug 2026",
+      "hours": 13,
+      "category": "AI & Agents",
+      "credentialId": "UC-17299fbc-e388-4067-bc09-c280fa99e273",
+      "verifyUrl": "https://ude.my/UC-17299fbc-e388-4067-bc09-c280fa99e273",
+      "featured": true
+    },
+    {
+      "id": "udemy-prompt-mastery",
+      "title": "Prompt Engineering Mastery: From Basics to Advanced",
+      "issuer": "Udemy",
+      "instructor": "Anton Voroniuk",
+      "date": "2026-08-18",
+      "displayDate": "Aug 2026",
+      "hours": 9.5,
+      "category": "AI & Agents",
+      "credentialId": "UC-df167624-a563-4180-8fbf-0fa3d9b858f2",
+      "verifyUrl": "https://ude.my/UC-df167624-a563-4180-8fbf-0fa3d9b858f2",
+      "featured": false
+    },
+    {
+      "id": "udemy-python-ds-ml",
+      "title": "Python for Data Science and Machine Learning Bootcamp",
+      "issuer": "Udemy",
+      "instructor": "Jose Portilla, Pierian Training",
+      "date": "2026-08-06",
+      "displayDate": "Aug 2026",
+      "hours": 25,
+      "category": "Data & ML",
+      "credentialId": "UC-3d2b571e-1bb4-4710-b205-8c1baa6392c9",
+      "verifyUrl": "https://ude.my/UC-3d2b571e-1bb4-4710-b205-8c1baa6392c9",
+      "featured": true
+    },
+    {
+      "id": "udemy-genai-beginners",
+      "title": "Generative AI for Beginners",
+      "issuer": "Udemy",
+      "instructor": "Aakriti E-Learning Academy",
+      "date": "2026-08-06",
+      "displayDate": "Aug 2026",
+      "hours": 4.5,
+      "category": "AI & Agents",
+      "credentialId": "UC-ab868ce2-f8f4-4836-a4cc-7574acc1bf59",
+      "verifyUrl": "https://ude.my/UC-ab868ce2-f8f4-4836-a4cc-7574acc1bf59",
+      "featured": false
+    },
+    {
+      "id": "udemy-prompt-bootcamp",
+      "title": "The Complete Prompt Engineering for AI Bootcamp (2026)",
+      "issuer": "Udemy",
+      "instructor": "Mike Taylor, James Phoenix",
+      "date": "2026-08-05",
+      "displayDate": "Aug 2026",
+      "hours": 22.5,
+      "category": "AI & Agents",
+      "credentialId": "UC-51db949d-9322-41bb-8a5e-7797c96b87a1",
+      "verifyUrl": "https://ude.my/UC-51db949d-9322-41bb-8a5e-7797c96b87a1",
+      "featured": true
+    },
+    {
+      "id": "udemy-excel-copilot",
+      "title": "Microsoft Copilot for Excel: AI-Powered Data Analysis",
+      "issuer": "Udemy",
+      "instructor": "Maven Analytics, Enrique Ruiz",
+      "date": "2026-08-04",
+      "displayDate": "Aug 2026",
+      "hours": 2,
+      "category": "Data & ML",
+      "credentialId": "UC-bf1c93f1-0f15-4a16-9108-ecfbd9589580",
+      "verifyUrl": "https://ude.my/UC-bf1c93f1-0f15-4a16-9108-ecfbd9589580",
+      "featured": false
+    },
+    {
+      "id": "udemy-sql-chatgpt",
+      "title": "ChatGPT for SQL Beginners: Learn SQL in 1 Hour",
+      "issuer": "Udemy",
+      "instructor": "365 Careers",
+      "date": "2026-08-04",
+      "displayDate": "Aug 2026",
+      "hours": 1,
+      "category": "Data & ML",
+      "credentialId": "UC-5bdf5f55-9983-41ad-9379-95ef3310b81a",
+      "verifyUrl": "https://ude.my/UC-5bdf5f55-9983-41ad-9379-95ef3310b81a",
+      "featured": false
+    },
+    {
+      "id": "udemy-data-analyst",
+      "title": "Data Analyst in Python, Tableau, SQL & ChatGPT with Projects",
+      "issuer": "Udemy",
+      "instructor": "Graeme Gordon",
+      "date": "2026-08-03",
+      "displayDate": "Aug 2026",
+      "hours": 21.5,
+      "category": "Data & ML",
+      "credentialId": "UC-ffe91f8e-d5a2-46a8-adb4-d3976550e308",
+      "verifyUrl": "https://ude.my/UC-ffe91f8e-d5a2-46a8-adb4-d3976550e308",
+      "featured": false
+    },
+    {
+      "id": "infosys-iot-platforms",
+      "title": "IoT Platforms Overview",
+      "issuer": "Infosys Springboard",
+      "instructor": "Infosys Limited",
+      "date": "2026-06-29",
+      "displayDate": "Jun 2026",
+      "hours": null,
+      "category": "IoT & Quantum",
+      "credentialId": "Verify via QR / OnWingspan",
+      "verifyUrl": "https://verify.onwingspan.com",
+      "featured": false
+    },
+    {
+      "id": "infosys-basics-python",
+      "title": "Basics of Python",
+      "issuer": "Infosys Springboard",
+      "instructor": "Infosys Limited",
+      "date": "2026-04-04",
+      "displayDate": "Apr 2026",
+      "hours": null,
+      "category": "Programming & Web",
+      "credentialId": "Verify via QR / OnWingspan",
+      "verifyUrl": "https://verify.onwingspan.com",
+      "featured": false
+    },
+    {
+      "id": "nptel-quantum",
+      "title": "Introduction to Quantum Computing: Quantum Algorithms and Qiskit",
+      "issuer": "NPTEL · IIT Madras",
+      "instructor": "IIT Madras (MoE, Govt. of India)",
+      "date": "2026-02-28",
+      "displayDate": "Jan–Feb 2026",
+      "hours": null,
+      "note": "4-week proctored course · 2 credits recommended · Consolidated score: 53%",
+      "category": "IoT & Quantum",
+      "credentialId": "NPTEL26CS89S472001822",
+      "verifyUrl": "",
+      "featured": true
+    },
+    {
+      "id": "wadhwani-jobready",
+      "title": "JobReady: Employability Skills (Basic Level)",
+      "issuer": "Wadhwani Foundation · APSSDC",
+      "instructor": "Wadhwani Foundation",
+      "date": "2026-01-18",
+      "displayDate": "Jan 2026",
+      "hours": 79,
+      "category": "Professional",
+      "credentialId": "Verify via QR",
+      "verifyUrl": "",
+      "featured": false
+    },
+    {
+      "id": "scaler-java",
+      "title": "Java Course — Mastering the Fundamentals",
+      "issuer": "Scaler Topics",
+      "instructor": "Scaler Topics (86 videos, 12 modules, 9 challenges)",
+      "date": "2025-11-05",
+      "displayDate": "Nov 2025",
+      "hours": null,
+      "category": "Programming & Web",
+      "credentialId": "Certificate of Excellence",
+      "verifyUrl": "",
+      "featured": false
+    },
+    {
+      "id": "adobe-coursera-genai",
+      "title": "Generative AI Content Creation",
+      "issuer": "Adobe (Coursera)",
+      "instructor": "Adobe",
+      "date": "2025-10-15",
+      "displayDate": "Oct 2025",
+      "hours": null,
+      "category": "AI & Agents",
+      "credentialId": "YC47YMPPMQ5J",
+      "verifyUrl": "https://coursera.org/verify/YC47YMPPMQ5J",
+      "featured": true
+    },
+    {
+      "id": "sololearn-java",
+      "title": "Introduction to Java",
+      "issuer": "Sololearn",
+      "instructor": "Sololearn",
+      "date": "2025-06-17",
+      "displayDate": "Jun 2025",
+      "hours": null,
+      "category": "Programming & Web",
+      "credentialId": "CC-OWFRUIGC",
+      "verifyUrl": "",
+      "featured": false
+    },
+    {
+      "id": "sololearn-c",
+      "title": "Introduction to C",
+      "issuer": "Sololearn",
+      "instructor": "Sololearn",
+      "date": "2025-02-10",
+      "displayDate": "Feb 2025",
+      "hours": null,
+      "category": "Programming & Web",
+      "credentialId": "CC-YSSRI827",
+      "verifyUrl": "",
+      "featured": false
+    }
+  ],
+  "languages": [
+    { "name": "English", "level": "Professional" },
+    { "name": "Telugu", "level": "Native" },
+    { "name": "Hindi", "level": "Conversational" }
+  ],
+  "focusAreas": [
+    "Multi-Agent AI Systems & Tool Calling",
+    "Retrieval-Augmented Generation (RAG)",
+    "LLM Evaluation & Guardrails",
+    "Full-Stack AI Web Deployment"
+  ]
+}
